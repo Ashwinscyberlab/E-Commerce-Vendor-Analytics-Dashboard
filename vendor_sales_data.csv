@@ -1,0 +1,401 @@
+Order_ID,Order_Date,Vendor_Name,Vendor_City,Product_Category,Product_Name,Quantity,Unit_Price,Sales,Cost,Profit,Order_Status
+ORD1001,2024-02-16,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Electric Kettle,6,3218,19308,13336,5972,Delivered
+ORD1002,2024-04-11,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,9,2052,18468,11627,6841,Delivered
+ORD1003,2024-04-10,CloudRetail Pvt Ltd,Bangalore,Electronics,Smart Watch,2,4568,9136,6098,3038,Delivered
+ORD1004,2024-01-18,UrbanDeals India,Chennai,Electronics,Wireless Mouse,13,3684,47892,29184,18708,Delivered
+ORD1005,2024-03-23,UrbanDeals India,Chennai,Fashion,Jacket,1,5245,5245,3190,2055,Delivered
+ORD1006,2024-01-20,UrbanDeals India,Chennai,Home Appliances,Iron Box,14,5980,83720,61705,22015,Delivered
+ORD1007,2024-02-23,CloudRetail Pvt Ltd,Bangalore,Fashion,Jeans,14,6654,93156,66105,27051,Delivered
+ORD1008,2024-04-13,QuickBuy Enterprises,Pune,Electronics,Wireless Mouse,6,4580,27480,17870,9610,Delivered
+ORD1009,2024-03-10,MegaMart Sellers,Hyderabad,Electronics,Bluetooth Speaker,3,3380,10140,6165,3975,Delivered
+ORD1010,2024-04-23,QuickBuy Enterprises,Pune,Electronics,Power Bank,13,6022,78286,48940,29346,Delivered
+ORD1011,2024-04-19,UrbanDeals India,Chennai,Home Appliances,Electric Kettle,1,5845,5845,3969,1876,Delivered
+ORD1012,2024-04-18,UrbanDeals India,Chennai,Home Appliances,Mixer Grinder,2,3479,6958,5124,1834,Delivered
+ORD1013,2024-02-20,SmartKart Solutions,Mumbai,Electronics,Power Bank,7,6731,47117,35544,11573,Delivered
+ORD1014,2024-01-30,QuickBuy Enterprises,Pune,Fashion,Jeans,15,3722,55830,37810,18020,Delivered
+ORD1015,2024-01-06,QuickBuy Enterprises,Pune,Fashion,Men T-Shirt,5,6878,34390,27295,7095,Cancelled
+ORD1016,2024-02-27,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Mixer Grinder,13,751,9763,7576,2187,Delivered
+ORD1017,2024-01-21,MegaMart Sellers,Hyderabad,Home Appliances,Mixer Grinder,11,2352,25872,19674,6198,Delivered
+ORD1018,2024-01-02,SmartKart Solutions,Mumbai,Home Appliances,Iron Box,14,5675,79450,51554,27896,Delivered
+ORD1019,2024-04-19,UrbanDeals India,Chennai,Electronics,Bluetooth Speaker,2,830,1660,1227,433,Cancelled
+ORD1020,2024-03-10,MegaMart Sellers,Hyderabad,Electronics,Wireless Mouse,5,4894,24470,18116,6354,Delivered
+ORD1021,2024-04-15,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Iron Box,12,5824,69888,49344,20544,Delivered
+ORD1022,2024-02-05,QuickBuy Enterprises,Pune,Fashion,Jacket,10,4606,46060,27853,18207,Cancelled
+ORD1023,2024-04-21,FastBuy Traders,Delhi,Electronics,Bluetooth Speaker,14,6253,87542,60792,26750,Delivered
+ORD1024,2024-03-14,UrbanDeals India,Chennai,Electronics,Keyboard,11,1235,13585,10027,3558,Delivered
+ORD1025,2024-03-05,UrbanDeals India,Chennai,Electronics,Power Bank,6,3238,19428,11699,7729,Delivered
+ORD1026,2024-04-26,QuickBuy Enterprises,Pune,Home Appliances,Air Fryer,4,6128,24512,18125,6387,Delivered
+ORD1027,2024-04-07,MegaMart Sellers,Hyderabad,Home Appliances,Iron Box,5,6365,31825,19900,11925,Delivered
+ORD1028,2024-03-14,QuickBuy Enterprises,Pune,Fashion,Women Kurti,7,6120,42840,31111,11729,Delivered
+ORD1029,2024-03-19,FastBuy Traders,Delhi,Electronics,Wireless Mouse,8,5262,42096,31945,10151,Delivered
+ORD1030,2024-01-05,SmartKart Solutions,Mumbai,Fashion,Men T-Shirt,12,3643,43716,31127,12589,Delivered
+ORD1031,2024-03-30,UrbanDeals India,Chennai,Fashion,Women Kurti,7,5569,38983,28439,10544,Delivered
+ORD1032,2024-01-11,QuickBuy Enterprises,Pune,Fashion,Women Kurti,1,4605,4605,3132,1473,Cancelled
+ORD1033,2024-04-29,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Iron Box,10,6744,67440,48513,18927,Delivered
+ORD1034,2024-01-30,QuickBuy Enterprises,Pune,Home Appliances,Iron Box,14,2371,33194,24675,8519,Delivered
+ORD1035,2024-02-21,UrbanDeals India,Chennai,Fashion,Men T-Shirt,9,4424,39816,25793,14023,Delivered
+ORD1036,2024-02-20,QuickBuy Enterprises,Pune,Fashion,Jacket,1,1571,1571,1062,509,Cancelled
+ORD1037,2024-01-10,UrbanDeals India,Chennai,Fashion,Men T-Shirt,15,4609,69135,50358,18777,Cancelled
+ORD1038,2024-01-06,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,5,5291,26455,19503,6952,Cancelled
+ORD1039,2024-03-04,QuickBuy Enterprises,Pune,Home Appliances,Air Fryer,10,3968,39680,24725,14955,Cancelled
+ORD1040,2024-01-13,MegaMart Sellers,Hyderabad,Fashion,Jeans,2,1262,2524,1701,823,Delivered
+ORD1041,2024-04-06,SmartKart Solutions,Mumbai,Home Appliances,Air Fryer,5,6540,32700,23602,9098,Delivered
+ORD1042,2024-01-02,CloudRetail Pvt Ltd,Bangalore,Fashion,Men T-Shirt,3,4739,14217,9519,4698,Delivered
+ORD1043,2024-02-20,FastBuy Traders,Delhi,Fashion,Men T-Shirt,3,968,2904,1967,937,Cancelled
+ORD1044,2024-01-10,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Air Fryer,4,3162,12648,9250,3398,Delivered
+ORD1045,2024-03-28,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Iron Box,8,6822,54576,43225,11351,Cancelled
+ORD1046,2024-03-31,SmartKart Solutions,Mumbai,Electronics,Wireless Mouse,9,5212,46908,34115,12793,Delivered
+ORD1047,2024-03-02,MegaMart Sellers,Hyderabad,Home Appliances,Mixer Grinder,6,3440,20640,12405,8235,Delivered
+ORD1048,2024-01-06,QuickBuy Enterprises,Pune,Electronics,Keyboard,10,3155,31550,20307,11243,Delivered
+ORD1049,2024-02-29,QuickBuy Enterprises,Pune,Fashion,Women Kurti,3,5873,17619,12315,5304,Delivered
+ORD1050,2024-03-02,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Iron Box,15,6245,93675,56868,36807,Cancelled
+ORD1051,2024-04-27,MegaMart Sellers,Hyderabad,Electronics,Power Bank,12,1160,13920,9831,4089,Delivered
+ORD1052,2024-04-25,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Mixer Grinder,9,5675,51075,33832,17243,Delivered
+ORD1053,2024-01-20,FastBuy Traders,Delhi,Fashion,Jacket,11,6545,71995,48072,23923,Delivered
+ORD1054,2024-04-23,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Electric Kettle,12,2815,33780,25617,8163,Delivered
+ORD1055,2024-04-16,SmartKart Solutions,Mumbai,Fashion,Jeans,12,4062,48744,31066,17678,Delivered
+ORD1056,2024-01-12,MegaMart Sellers,Hyderabad,Electronics,Power Bank,1,4405,4405,2653,1752,Delivered
+ORD1057,2024-04-28,MegaMart Sellers,Hyderabad,Electronics,Smart Watch,11,1999,21989,14326,7663,Delivered
+ORD1058,2024-04-24,SmartKart Solutions,Mumbai,Electronics,Power Bank,15,4936,74040,49567,24473,Delivered
+ORD1059,2024-04-21,SmartKart Solutions,Mumbai,Home Appliances,Iron Box,13,2863,37219,22953,14266,Cancelled
+ORD1060,2024-04-14,FastBuy Traders,Delhi,Home Appliances,Mixer Grinder,3,6715,20145,13528,6617,Cancelled
+ORD1061,2024-02-05,QuickBuy Enterprises,Pune,Home Appliances,Air Fryer,6,6709,40254,27651,12603,Delivered
+ORD1062,2024-01-05,UrbanDeals India,Chennai,Electronics,Smart Watch,13,749,9737,6709,3028,Delivered
+ORD1063,2024-02-15,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Air Fryer,1,4485,4485,3532,953,Cancelled
+ORD1064,2024-02-21,FastBuy Traders,Delhi,Fashion,Women Kurti,10,5589,55890,42195,13695,Cancelled
+ORD1065,2024-04-16,QuickBuy Enterprises,Pune,Electronics,Wireless Mouse,4,4384,17536,13315,4221,Delivered
+ORD1066,2024-04-06,SmartKart Solutions,Mumbai,Fashion,Men T-Shirt,2,3030,6060,4334,1726,Delivered
+ORD1067,2024-02-07,SmartKart Solutions,Mumbai,Fashion,Men T-Shirt,2,1588,3176,2259,917,Delivered
+ORD1068,2024-03-10,SmartKart Solutions,Mumbai,Fashion,Jacket,15,1453,21795,14601,7194,Delivered
+ORD1069,2024-02-07,QuickBuy Enterprises,Pune,Electronics,Keyboard,3,562,1686,1215,471,Delivered
+ORD1070,2024-02-16,SmartKart Solutions,Mumbai,Electronics,Bluetooth Speaker,7,3981,27867,19489,8378,Delivered
+ORD1071,2024-02-15,MegaMart Sellers,Hyderabad,Fashion,Men T-Shirt,6,4530,27180,18413,8767,Delivered
+ORD1072,2024-03-02,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Mixer Grinder,3,4204,12612,9550,3062,Cancelled
+ORD1073,2024-03-27,MegaMart Sellers,Hyderabad,Electronics,Smart Watch,8,2203,17624,10787,6837,Delivered
+ORD1074,2024-02-19,FastBuy Traders,Delhi,Home Appliances,Air Fryer,15,6800,102000,72173,29827,Delivered
+ORD1075,2024-02-23,CloudRetail Pvt Ltd,Bangalore,Electronics,Bluetooth Speaker,14,6619,92666,62439,30227,Cancelled
+ORD1076,2024-03-22,SmartKart Solutions,Mumbai,Electronics,Keyboard,8,3000,24000,17452,6548,Delivered
+ORD1077,2024-03-07,QuickBuy Enterprises,Pune,Electronics,Keyboard,13,5737,74581,53850,20731,Delivered
+ORD1078,2024-02-02,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Air Fryer,10,1525,15250,11439,3811,Cancelled
+ORD1079,2024-02-29,CloudRetail Pvt Ltd,Bangalore,Fashion,Jeans,7,4255,29785,21655,8130,Delivered
+ORD1080,2024-04-26,SmartKart Solutions,Mumbai,Home Appliances,Mixer Grinder,12,4394,52728,38772,13956,Delivered
+ORD1081,2024-01-06,MegaMart Sellers,Hyderabad,Fashion,Women Kurti,3,3638,10914,7874,3040,Cancelled
+ORD1082,2024-01-22,QuickBuy Enterprises,Pune,Fashion,Jacket,11,2327,25597,19123,6474,Delivered
+ORD1083,2024-04-05,MegaMart Sellers,Hyderabad,Electronics,Keyboard,6,6301,37806,25466,12340,Delivered
+ORD1084,2024-02-07,SmartKart Solutions,Mumbai,Fashion,Jacket,5,3604,18020,13396,4624,Cancelled
+ORD1085,2024-04-07,MegaMart Sellers,Hyderabad,Home Appliances,Air Fryer,9,2524,22716,15541,7175,Delivered
+ORD1086,2024-03-19,SmartKart Solutions,Mumbai,Fashion,Women Kurti,5,5319,26595,18354,8241,Cancelled
+ORD1087,2024-01-23,QuickBuy Enterprises,Pune,Electronics,Power Bank,12,1582,18984,14697,4287,Delivered
+ORD1088,2024-04-10,UrbanDeals India,Chennai,Home Appliances,Air Fryer,10,1031,10310,8124,2186,Delivered
+ORD1089,2024-01-16,CloudRetail Pvt Ltd,Bangalore,Fashion,Women Kurti,7,3549,24843,18639,6204,Cancelled
+ORD1090,2024-03-04,UrbanDeals India,Chennai,Fashion,Women Kurti,3,5242,15726,12557,3169,Cancelled
+ORD1091,2024-02-08,FastBuy Traders,Delhi,Fashion,Men T-Shirt,11,3153,34683,21791,12892,Delivered
+ORD1092,2024-03-04,QuickBuy Enterprises,Pune,Electronics,Wireless Mouse,9,5676,51084,35284,15800,Delivered
+ORD1093,2024-03-16,QuickBuy Enterprises,Pune,Home Appliances,Electric Kettle,13,5872,76336,57657,18679,Delivered
+ORD1094,2024-02-25,MegaMart Sellers,Hyderabad,Fashion,Women Kurti,4,4055,16220,12392,3828,Cancelled
+ORD1095,2024-02-05,SmartKart Solutions,Mumbai,Electronics,Power Bank,12,6458,77496,60695,16801,Delivered
+ORD1096,2024-01-02,CloudRetail Pvt Ltd,Bangalore,Fashion,Jacket,10,2252,22520,17516,5004,Delivered
+ORD1097,2024-04-12,FastBuy Traders,Delhi,Fashion,Jeans,7,1837,12859,9213,3646,Delivered
+ORD1098,2024-03-17,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,3,2381,7143,4573,2570,Delivered
+ORD1099,2024-03-17,QuickBuy Enterprises,Pune,Fashion,Women Kurti,3,1357,4071,2977,1094,Cancelled
+ORD1100,2024-01-30,CloudRetail Pvt Ltd,Bangalore,Electronics,Bluetooth Speaker,1,588,588,454,134,Delivered
+ORD1101,2024-01-18,MegaMart Sellers,Hyderabad,Fashion,Women Kurti,6,679,4074,2658,1416,Delivered
+ORD1102,2024-04-18,MegaMart Sellers,Hyderabad,Fashion,Jacket,5,1631,8155,6361,1794,Delivered
+ORD1103,2024-01-07,MegaMart Sellers,Hyderabad,Electronics,Power Bank,6,817,4902,3894,1008,Delivered
+ORD1104,2024-03-21,SmartKart Solutions,Mumbai,Electronics,Smart Watch,1,2622,2622,2046,576,Cancelled
+ORD1105,2024-04-28,FastBuy Traders,Delhi,Fashion,Jacket,14,5803,81242,56708,24534,Delivered
+ORD1106,2024-02-07,FastBuy Traders,Delhi,Fashion,Jeans,3,4797,14391,10352,4039,Delivered
+ORD1107,2024-03-15,FastBuy Traders,Delhi,Electronics,Smart Watch,5,3876,19380,13826,5554,Delivered
+ORD1108,2024-03-22,MegaMart Sellers,Hyderabad,Fashion,Jacket,3,5213,15639,9779,5860,Cancelled
+ORD1109,2024-01-29,SmartKart Solutions,Mumbai,Home Appliances,Mixer Grinder,13,6696,87048,61679,25369,Cancelled
+ORD1110,2024-01-16,UrbanDeals India,Chennai,Home Appliances,Air Fryer,3,2723,8169,6177,1992,Delivered
+ORD1111,2024-01-18,FastBuy Traders,Delhi,Electronics,Bluetooth Speaker,9,6106,54954,37932,17022,Delivered
+ORD1112,2024-02-14,SmartKart Solutions,Mumbai,Electronics,Power Bank,7,6488,45416,28775,16641,Delivered
+ORD1113,2024-03-02,QuickBuy Enterprises,Pune,Home Appliances,Mixer Grinder,7,4082,28574,19253,9321,Delivered
+ORD1114,2024-01-12,QuickBuy Enterprises,Pune,Electronics,Power Bank,14,1020,14280,10223,4057,Cancelled
+ORD1115,2024-01-11,SmartKart Solutions,Mumbai,Electronics,Keyboard,4,6265,25060,17530,7530,Delivered
+ORD1116,2024-01-11,UrbanDeals India,Chennai,Fashion,Women Kurti,14,4436,62104,40981,21123,Cancelled
+ORD1117,2024-04-28,SmartKart Solutions,Mumbai,Fashion,Women Kurti,3,1583,4749,3128,1621,Delivered
+ORD1118,2024-02-25,FastBuy Traders,Delhi,Home Appliances,Air Fryer,14,1162,16268,12091,4177,Cancelled
+ORD1119,2024-01-09,MegaMart Sellers,Hyderabad,Electronics,Keyboard,10,5274,52740,41698,11042,Cancelled
+ORD1120,2024-02-23,UrbanDeals India,Chennai,Home Appliances,Mixer Grinder,12,1225,14700,9556,5144,Cancelled
+ORD1121,2024-02-19,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Electric Kettle,7,1196,8372,5601,2771,Delivered
+ORD1122,2024-03-01,UrbanDeals India,Chennai,Home Appliances,Mixer Grinder,11,2226,24486,17055,7431,Delivered
+ORD1123,2024-01-18,SmartKart Solutions,Mumbai,Fashion,Jacket,13,3706,48178,38114,10064,Delivered
+ORD1124,2024-01-05,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Electric Kettle,5,2984,14920,9194,5726,Delivered
+ORD1125,2024-01-08,QuickBuy Enterprises,Pune,Electronics,Power Bank,4,994,3976,2805,1171,Cancelled
+ORD1126,2024-01-14,FastBuy Traders,Delhi,Fashion,Jeans,13,5190,67470,49403,18067,Delivered
+ORD1127,2024-04-06,FastBuy Traders,Delhi,Fashion,Women Kurti,14,6806,95284,68621,26663,Cancelled
+ORD1128,2024-03-30,MegaMart Sellers,Hyderabad,Electronics,Keyboard,5,3928,19640,14187,5453,Cancelled
+ORD1129,2024-04-11,MegaMart Sellers,Hyderabad,Fashion,Men T-Shirt,15,1008,15120,11788,3332,Delivered
+ORD1130,2024-01-30,FastBuy Traders,Delhi,Fashion,Jeans,9,6272,56448,42867,13581,Cancelled
+ORD1131,2024-02-12,FastBuy Traders,Delhi,Electronics,Power Bank,7,6539,45773,29290,16483,Delivered
+ORD1132,2024-02-13,QuickBuy Enterprises,Pune,Electronics,Keyboard,2,5910,11820,8518,3302,Cancelled
+ORD1133,2024-02-05,UrbanDeals India,Chennai,Home Appliances,Air Fryer,3,5098,15294,11008,4286,Delivered
+ORD1134,2024-01-15,QuickBuy Enterprises,Pune,Electronics,Power Bank,8,6794,54352,39854,14498,Cancelled
+ORD1135,2024-03-10,MegaMart Sellers,Hyderabad,Electronics,Smart Watch,5,1538,7690,6130,1560,Delivered
+ORD1136,2024-02-20,UrbanDeals India,Chennai,Electronics,Power Bank,5,1473,7365,4457,2908,Cancelled
+ORD1137,2024-04-17,UrbanDeals India,Chennai,Fashion,Women Kurti,9,5738,51642,35820,15822,Delivered
+ORD1138,2024-01-05,MegaMart Sellers,Hyderabad,Electronics,Wireless Mouse,7,3477,24339,19058,5281,Delivered
+ORD1139,2024-03-04,FastBuy Traders,Delhi,Fashion,Men T-Shirt,5,5399,26995,18122,8873,Delivered
+ORD1140,2024-03-03,SmartKart Solutions,Mumbai,Electronics,Smart Watch,5,850,4250,2840,1410,Delivered
+ORD1141,2024-03-19,SmartKart Solutions,Mumbai,Fashion,Men T-Shirt,10,5731,57310,45264,12046,Cancelled
+ORD1142,2024-03-19,CloudRetail Pvt Ltd,Bangalore,Fashion,Women Kurti,6,3620,21720,15386,6334,Delivered
+ORD1143,2024-04-20,MegaMart Sellers,Hyderabad,Fashion,Men T-Shirt,6,868,5208,3369,1839,Cancelled
+ORD1144,2024-03-14,MegaMart Sellers,Hyderabad,Electronics,Bluetooth Speaker,14,1317,18438,14357,4081,Delivered
+ORD1145,2024-04-24,UrbanDeals India,Chennai,Home Appliances,Mixer Grinder,6,2553,15318,12143,3175,Delivered
+ORD1146,2024-04-24,CloudRetail Pvt Ltd,Bangalore,Electronics,Wireless Mouse,4,4176,16704,10237,6467,Delivered
+ORD1147,2024-04-13,UrbanDeals India,Chennai,Electronics,Keyboard,3,2346,7038,4424,2614,Delivered
+ORD1148,2024-02-12,QuickBuy Enterprises,Pune,Fashion,Women Kurti,13,6615,85995,68510,17485,Cancelled
+ORD1149,2024-02-12,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,7,6745,47215,33990,13225,Cancelled
+ORD1150,2024-01-10,MegaMart Sellers,Hyderabad,Home Appliances,Iron Box,12,1236,14832,9336,5496,Cancelled
+ORD1151,2024-04-07,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Iron Box,11,6449,70939,42637,28302,Delivered
+ORD1152,2024-04-12,FastBuy Traders,Delhi,Electronics,Keyboard,5,6307,31535,22979,8556,Delivered
+ORD1153,2024-04-14,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,13,4979,64727,41328,23399,Delivered
+ORD1154,2024-04-27,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,6,642,3852,2433,1419,Cancelled
+ORD1155,2024-01-18,SmartKart Solutions,Mumbai,Fashion,Men T-Shirt,14,4299,60186,41423,18763,Delivered
+ORD1156,2024-04-07,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Air Fryer,3,939,2817,1915,902,Delivered
+ORD1157,2024-03-20,SmartKart Solutions,Mumbai,Electronics,Keyboard,4,4507,18028,11912,6116,Cancelled
+ORD1158,2024-04-27,MegaMart Sellers,Hyderabad,Home Appliances,Mixer Grinder,2,3557,7114,4970,2144,Delivered
+ORD1159,2024-02-05,QuickBuy Enterprises,Pune,Electronics,Wireless Mouse,14,5974,83636,63023,20613,Cancelled
+ORD1160,2024-04-10,CloudRetail Pvt Ltd,Bangalore,Electronics,Smart Watch,2,3364,6728,4691,2037,Delivered
+ORD1161,2024-03-02,MegaMart Sellers,Hyderabad,Home Appliances,Electric Kettle,7,1031,7217,5006,2211,Cancelled
+ORD1162,2024-04-14,MegaMart Sellers,Hyderabad,Fashion,Men T-Shirt,9,5591,50319,36993,13326,Delivered
+ORD1163,2024-03-08,MegaMart Sellers,Hyderabad,Fashion,Women Kurti,3,6327,18981,15007,3974,Cancelled
+ORD1164,2024-03-03,MegaMart Sellers,Hyderabad,Electronics,Bluetooth Speaker,3,2062,6186,3955,2231,Delivered
+ORD1165,2024-03-26,QuickBuy Enterprises,Pune,Home Appliances,Air Fryer,2,1719,3438,2606,832,Delivered
+ORD1166,2024-01-04,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Air Fryer,4,4393,17572,11192,6380,Delivered
+ORD1167,2024-01-18,CloudRetail Pvt Ltd,Bangalore,Electronics,Bluetooth Speaker,10,2750,27500,18365,9135,Delivered
+ORD1168,2024-03-01,UrbanDeals India,Chennai,Electronics,Keyboard,1,2391,2391,1787,604,Delivered
+ORD1169,2024-01-04,SmartKart Solutions,Mumbai,Fashion,Women Kurti,13,4602,59826,40036,19790,Cancelled
+ORD1170,2024-02-26,QuickBuy Enterprises,Pune,Home Appliances,Air Fryer,14,543,7602,5531,2071,Delivered
+ORD1171,2024-01-31,QuickBuy Enterprises,Pune,Home Appliances,Iron Box,15,1102,16530,11580,4950,Delivered
+ORD1172,2024-03-26,MegaMart Sellers,Hyderabad,Home Appliances,Mixer Grinder,10,6488,64880,39104,25776,Cancelled
+ORD1173,2024-03-09,CloudRetail Pvt Ltd,Bangalore,Electronics,Smart Watch,7,6334,44338,31819,12519,Delivered
+ORD1174,2024-04-24,CloudRetail Pvt Ltd,Bangalore,Fashion,Women Kurti,12,5816,69792,50166,19626,Delivered
+ORD1175,2024-01-20,UrbanDeals India,Chennai,Fashion,Women Kurti,3,582,1746,1174,572,Delivered
+ORD1176,2024-03-23,QuickBuy Enterprises,Pune,Fashion,Men T-Shirt,11,5093,56023,42346,13677,Delivered
+ORD1177,2024-01-28,UrbanDeals India,Chennai,Home Appliances,Mixer Grinder,10,2382,23820,17531,6289,Delivered
+ORD1178,2024-02-29,CloudRetail Pvt Ltd,Bangalore,Electronics,Keyboard,1,3686,3686,2309,1377,Cancelled
+ORD1179,2024-03-23,SmartKart Solutions,Mumbai,Home Appliances,Iron Box,1,1755,1755,1143,612,Delivered
+ORD1180,2024-01-29,QuickBuy Enterprises,Pune,Electronics,Power Bank,3,5313,15939,11295,4644,Cancelled
+ORD1181,2024-03-22,UrbanDeals India,Chennai,Home Appliances,Air Fryer,8,619,4952,3261,1691,Delivered
+ORD1182,2024-03-18,SmartKart Solutions,Mumbai,Fashion,Jacket,15,1709,25635,17041,8594,Delivered
+ORD1183,2024-02-16,QuickBuy Enterprises,Pune,Electronics,Power Bank,10,3376,33760,21008,12752,Delivered
+ORD1184,2024-03-09,SmartKart Solutions,Mumbai,Home Appliances,Iron Box,1,5414,5414,4005,1409,Delivered
+ORD1185,2024-04-21,CloudRetail Pvt Ltd,Bangalore,Fashion,Men T-Shirt,12,1280,15360,11180,4180,Delivered
+ORD1186,2024-01-12,CloudRetail Pvt Ltd,Bangalore,Fashion,Men T-Shirt,12,2605,31260,21972,9288,Delivered
+ORD1187,2024-03-05,QuickBuy Enterprises,Pune,Electronics,Smart Watch,3,3111,9333,7284,2049,Delivered
+ORD1188,2024-02-12,UrbanDeals India,Chennai,Fashion,Jeans,9,6227,56043,36230,19813,Delivered
+ORD1189,2024-03-20,QuickBuy Enterprises,Pune,Home Appliances,Mixer Grinder,15,6640,99600,63941,35659,Delivered
+ORD1190,2024-02-27,QuickBuy Enterprises,Pune,Fashion,Jacket,7,5411,37877,24034,13843,Delivered
+ORD1191,2024-04-15,UrbanDeals India,Chennai,Fashion,Jeans,7,5161,36127,27499,8628,Delivered
+ORD1192,2024-02-17,SmartKart Solutions,Mumbai,Electronics,Bluetooth Speaker,11,6677,73447,54684,18763,Cancelled
+ORD1193,2024-03-10,QuickBuy Enterprises,Pune,Home Appliances,Iron Box,9,6394,57546,37605,19941,Cancelled
+ORD1194,2024-03-20,MegaMart Sellers,Hyderabad,Electronics,Power Bank,13,6588,85644,64190,21454,Delivered
+ORD1195,2024-02-01,QuickBuy Enterprises,Pune,Fashion,Women Kurti,11,2638,29018,22136,6882,Delivered
+ORD1196,2024-04-28,CloudRetail Pvt Ltd,Bangalore,Fashion,Women Kurti,5,2868,14340,10182,4158,Delivered
+ORD1197,2024-03-11,UrbanDeals India,Chennai,Home Appliances,Air Fryer,10,2761,27610,20229,7381,Delivered
+ORD1198,2024-03-23,FastBuy Traders,Delhi,Home Appliances,Electric Kettle,4,6526,26104,16693,9411,Delivered
+ORD1199,2024-01-03,QuickBuy Enterprises,Pune,Fashion,Men T-Shirt,9,1859,16731,12210,4521,Cancelled
+ORD1200,2024-02-16,SmartKart Solutions,Mumbai,Home Appliances,Air Fryer,6,2787,16722,12620,4102,Delivered
+ORD1201,2024-03-03,QuickBuy Enterprises,Pune,Electronics,Power Bank,8,6087,48696,33533,15163,Delivered
+ORD1202,2024-03-05,UrbanDeals India,Chennai,Electronics,Bluetooth Speaker,12,1638,19656,14051,5605,Delivered
+ORD1203,2024-04-28,SmartKart Solutions,Mumbai,Electronics,Keyboard,15,1890,28350,20457,7893,Delivered
+ORD1204,2024-03-23,QuickBuy Enterprises,Pune,Home Appliances,Iron Box,2,2631,5262,3507,1755,Cancelled
+ORD1205,2024-02-15,UrbanDeals India,Chennai,Fashion,Jacket,6,3403,20418,14283,6135,Delivered
+ORD1206,2024-02-16,MegaMart Sellers,Hyderabad,Electronics,Power Bank,5,1461,7305,4984,2321,Delivered
+ORD1207,2024-03-17,UrbanDeals India,Chennai,Electronics,Wireless Mouse,7,5584,39088,27413,11675,Delivered
+ORD1208,2024-01-20,FastBuy Traders,Delhi,Home Appliances,Air Fryer,4,6579,26316,15837,10479,Delivered
+ORD1209,2024-03-02,UrbanDeals India,Chennai,Home Appliances,Mixer Grinder,13,2572,33436,23454,9982,Delivered
+ORD1210,2024-02-21,MegaMart Sellers,Hyderabad,Home Appliances,Air Fryer,13,5646,73398,53408,19990,Delivered
+ORD1211,2024-04-19,SmartKart Solutions,Mumbai,Electronics,Keyboard,8,2119,16952,11937,5015,Cancelled
+ORD1212,2024-04-01,SmartKart Solutions,Mumbai,Electronics,Keyboard,10,6824,68240,42941,25299,Delivered
+ORD1213,2024-01-03,MegaMart Sellers,Hyderabad,Home Appliances,Iron Box,4,5761,23044,16421,6623,Cancelled
+ORD1214,2024-01-12,QuickBuy Enterprises,Pune,Electronics,Bluetooth Speaker,13,4779,62127,45572,16555,Delivered
+ORD1215,2024-01-06,SmartKart Solutions,Mumbai,Fashion,Jeans,11,3080,33880,25559,8321,Delivered
+ORD1216,2024-04-08,SmartKart Solutions,Mumbai,Home Appliances,Air Fryer,4,4169,16676,11637,5039,Delivered
+ORD1217,2024-03-12,FastBuy Traders,Delhi,Fashion,Jacket,2,5974,11948,7207,4741,Cancelled
+ORD1218,2024-04-25,FastBuy Traders,Delhi,Fashion,Jacket,4,6432,25728,16972,8756,Delivered
+ORD1219,2024-01-14,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,5,5826,29130,21427,7703,Delivered
+ORD1220,2024-01-12,FastBuy Traders,Delhi,Electronics,Smart Watch,11,5263,57893,41889,16004,Delivered
+ORD1221,2024-04-07,FastBuy Traders,Delhi,Electronics,Power Bank,6,758,4548,3251,1297,Delivered
+ORD1222,2024-03-19,CloudRetail Pvt Ltd,Bangalore,Fashion,Jacket,5,1672,8360,6507,1853,Delivered
+ORD1223,2024-01-22,MegaMart Sellers,Hyderabad,Home Appliances,Air Fryer,7,1758,12306,8625,3681,Delivered
+ORD1224,2024-03-16,UrbanDeals India,Chennai,Home Appliances,Iron Box,5,1942,9710,6095,3615,Delivered
+ORD1225,2024-04-28,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,1,2450,2450,1574,876,Delivered
+ORD1226,2024-03-11,SmartKart Solutions,Mumbai,Home Appliances,Air Fryer,1,6050,6050,4112,1938,Cancelled
+ORD1227,2024-01-14,SmartKart Solutions,Mumbai,Electronics,Keyboard,12,6204,74448,53084,21364,Delivered
+ORD1228,2024-03-12,UrbanDeals India,Chennai,Electronics,Wireless Mouse,4,4906,19624,14279,5345,Delivered
+ORD1229,2024-03-29,SmartKart Solutions,Mumbai,Home Appliances,Air Fryer,11,6563,72193,46795,25398,Cancelled
+ORD1230,2024-02-03,UrbanDeals India,Chennai,Electronics,Keyboard,5,6054,30270,24007,6263,Delivered
+ORD1231,2024-02-16,QuickBuy Enterprises,Pune,Electronics,Keyboard,9,2227,20043,13888,6155,Delivered
+ORD1232,2024-01-30,UrbanDeals India,Chennai,Electronics,Power Bank,15,5435,81525,50999,30526,Delivered
+ORD1233,2024-04-05,UrbanDeals India,Chennai,Fashion,Women Kurti,5,5296,26480,16361,10119,Cancelled
+ORD1234,2024-04-25,QuickBuy Enterprises,Pune,Electronics,Bluetooth Speaker,10,3135,31350,23387,7963,Cancelled
+ORD1235,2024-04-10,FastBuy Traders,Delhi,Home Appliances,Mixer Grinder,14,6284,87976,67786,20190,Delivered
+ORD1236,2024-01-04,MegaMart Sellers,Hyderabad,Fashion,Jacket,3,2576,7728,5549,2179,Delivered
+ORD1237,2024-01-09,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Electric Kettle,2,6450,12900,9341,3559,Cancelled
+ORD1238,2024-03-20,UrbanDeals India,Chennai,Electronics,Wireless Mouse,10,6755,67550,47997,19553,Delivered
+ORD1239,2024-02-25,FastBuy Traders,Delhi,Fashion,Jeans,2,1916,3832,2439,1393,Cancelled
+ORD1240,2024-01-11,CloudRetail Pvt Ltd,Bangalore,Fashion,Men T-Shirt,6,4993,29958,23551,6407,Delivered
+ORD1241,2024-03-19,FastBuy Traders,Delhi,Home Appliances,Air Fryer,6,3281,19686,13445,6241,Delivered
+ORD1242,2024-04-03,MegaMart Sellers,Hyderabad,Electronics,Bluetooth Speaker,2,1802,3604,2552,1052,Delivered
+ORD1243,2024-01-07,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,1,5065,5065,3155,1910,Cancelled
+ORD1244,2024-01-14,MegaMart Sellers,Hyderabad,Home Appliances,Iron Box,7,3404,23828,17981,5847,Delivered
+ORD1245,2024-03-10,QuickBuy Enterprises,Pune,Fashion,Jeans,5,5920,29600,23379,6221,Cancelled
+ORD1246,2024-04-11,SmartKart Solutions,Mumbai,Home Appliances,Iron Box,7,2559,17913,12716,5197,Delivered
+ORD1247,2024-03-23,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Mixer Grinder,11,5067,55737,38744,16993,Delivered
+ORD1248,2024-04-17,QuickBuy Enterprises,Pune,Home Appliances,Air Fryer,8,3055,24440,16485,7955,Delivered
+ORD1249,2024-01-28,SmartKart Solutions,Mumbai,Fashion,Women Kurti,10,663,6630,4239,2391,Delivered
+ORD1250,2024-04-19,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,5,2125,10625,6443,4182,Delivered
+ORD1251,2024-01-04,SmartKart Solutions,Mumbai,Fashion,Jacket,13,6479,84227,54513,29714,Delivered
+ORD1252,2024-04-24,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,8,3541,28328,22236,6092,Cancelled
+ORD1253,2024-04-02,UrbanDeals India,Chennai,Electronics,Smart Watch,5,5416,27080,21297,5783,Delivered
+ORD1254,2024-02-09,CloudRetail Pvt Ltd,Bangalore,Electronics,Bluetooth Speaker,8,3801,30408,21283,9125,Cancelled
+ORD1255,2024-04-22,UrbanDeals India,Chennai,Fashion,Jeans,2,3933,7866,4769,3097,Delivered
+ORD1256,2024-01-01,SmartKart Solutions,Mumbai,Fashion,Men T-Shirt,5,6537,32685,25856,6829,Delivered
+ORD1257,2024-02-02,UrbanDeals India,Chennai,Electronics,Keyboard,1,4550,4550,3534,1016,Delivered
+ORD1258,2024-01-20,SmartKart Solutions,Mumbai,Fashion,Men T-Shirt,7,5489,38423,23611,14812,Delivered
+ORD1259,2024-02-29,FastBuy Traders,Delhi,Fashion,Women Kurti,5,3662,18310,12625,5685,Delivered
+ORD1260,2024-04-22,UrbanDeals India,Chennai,Electronics,Wireless Mouse,7,1847,12929,8276,4653,Delivered
+ORD1261,2024-04-24,FastBuy Traders,Delhi,Fashion,Men T-Shirt,7,1503,10521,8224,2297,Delivered
+ORD1262,2024-03-02,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,7,2954,20678,12510,8168,Cancelled
+ORD1263,2024-01-02,MegaMart Sellers,Hyderabad,Fashion,Women Kurti,15,1065,15975,11856,4119,Delivered
+ORD1264,2024-03-15,FastBuy Traders,Delhi,Fashion,Men T-Shirt,1,1749,1749,1174,575,Delivered
+ORD1265,2024-03-01,SmartKart Solutions,Mumbai,Home Appliances,Iron Box,10,4919,49190,35538,13652,Delivered
+ORD1266,2024-01-21,SmartKart Solutions,Mumbai,Electronics,Keyboard,12,6078,72936,44696,28240,Delivered
+ORD1267,2024-03-16,UrbanDeals India,Chennai,Electronics,Keyboard,4,1271,5084,3658,1426,Delivered
+ORD1268,2024-03-08,QuickBuy Enterprises,Pune,Home Appliances,Electric Kettle,8,1805,14440,9793,4647,Cancelled
+ORD1269,2024-03-19,UrbanDeals India,Chennai,Home Appliances,Air Fryer,4,6715,26860,21016,5844,Delivered
+ORD1270,2024-02-12,CloudRetail Pvt Ltd,Bangalore,Fashion,Jeans,15,897,13455,10607,2848,Delivered
+ORD1271,2024-04-07,MegaMart Sellers,Hyderabad,Home Appliances,Air Fryer,2,2565,5130,3428,1702,Cancelled
+ORD1272,2024-04-24,CloudRetail Pvt Ltd,Bangalore,Fashion,Men T-Shirt,1,5383,5383,3249,2134,Delivered
+ORD1273,2024-04-01,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Electric Kettle,6,5637,33822,26492,7330,Delivered
+ORD1274,2024-04-06,QuickBuy Enterprises,Pune,Electronics,Bluetooth Speaker,4,5855,23420,17794,5626,Delivered
+ORD1275,2024-01-11,FastBuy Traders,Delhi,Home Appliances,Electric Kettle,14,3031,42434,31569,10865,Cancelled
+ORD1276,2024-01-03,UrbanDeals India,Chennai,Home Appliances,Air Fryer,13,5759,74867,49542,25325,Delivered
+ORD1277,2024-03-12,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,6,3193,19158,13377,5781,Delivered
+ORD1278,2024-03-10,QuickBuy Enterprises,Pune,Fashion,Women Kurti,10,958,9580,7131,2449,Delivered
+ORD1279,2024-02-12,SmartKart Solutions,Mumbai,Electronics,Wireless Mouse,13,4442,57746,35150,22596,Delivered
+ORD1280,2024-03-13,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Air Fryer,2,3144,6288,4299,1989,Delivered
+ORD1281,2024-04-17,CloudRetail Pvt Ltd,Bangalore,Fashion,Jacket,15,1775,26625,21057,5568,Cancelled
+ORD1282,2024-04-28,MegaMart Sellers,Hyderabad,Home Appliances,Electric Kettle,6,2856,17136,13525,3611,Delivered
+ORD1283,2024-01-07,QuickBuy Enterprises,Pune,Electronics,Keyboard,9,2012,18108,11565,6543,Delivered
+ORD1284,2024-02-21,UrbanDeals India,Chennai,Home Appliances,Electric Kettle,8,6953,55624,33549,22075,Delivered
+ORD1285,2024-04-14,SmartKart Solutions,Mumbai,Fashion,Women Kurti,15,3875,58125,41564,16561,Delivered
+ORD1286,2024-03-29,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Electric Kettle,2,1495,2990,1934,1056,Delivered
+ORD1287,2024-01-27,SmartKart Solutions,Mumbai,Fashion,Jeans,7,5563,38941,29856,9085,Delivered
+ORD1288,2024-03-20,QuickBuy Enterprises,Pune,Home Appliances,Electric Kettle,8,6119,48952,36953,11999,Delivered
+ORD1289,2024-01-02,UrbanDeals India,Chennai,Home Appliances,Air Fryer,14,1190,16660,10111,6549,Cancelled
+ORD1290,2024-01-02,CloudRetail Pvt Ltd,Bangalore,Fashion,Jacket,5,3088,15440,11088,4352,Delivered
+ORD1291,2024-01-11,QuickBuy Enterprises,Pune,Fashion,Men T-Shirt,15,5031,75465,49114,26351,Cancelled
+ORD1292,2024-02-07,QuickBuy Enterprises,Pune,Electronics,Bluetooth Speaker,8,804,6432,5009,1423,Delivered
+ORD1293,2024-04-15,SmartKart Solutions,Mumbai,Electronics,Smart Watch,7,6935,48545,37628,10917,Delivered
+ORD1294,2024-03-11,MegaMart Sellers,Hyderabad,Fashion,Women Kurti,9,3345,30105,23257,6848,Delivered
+ORD1295,2024-03-05,MegaMart Sellers,Hyderabad,Electronics,Keyboard,8,5147,41176,24712,16464,Cancelled
+ORD1296,2024-04-03,SmartKart Solutions,Mumbai,Electronics,Bluetooth Speaker,11,1216,13376,10639,2737,Cancelled
+ORD1297,2024-04-05,MegaMart Sellers,Hyderabad,Fashion,Jacket,3,6882,20646,13032,7614,Delivered
+ORD1298,2024-01-20,MegaMart Sellers,Hyderabad,Home Appliances,Mixer Grinder,14,2762,38668,23745,14923,Delivered
+ORD1299,2024-03-02,FastBuy Traders,Delhi,Home Appliances,Mixer Grinder,8,4962,39696,30081,9615,Cancelled
+ORD1300,2024-03-01,SmartKart Solutions,Mumbai,Electronics,Power Bank,11,4374,48114,37973,10141,Cancelled
+ORD1301,2024-04-27,MegaMart Sellers,Hyderabad,Home Appliances,Electric Kettle,10,3292,32920,22863,10057,Delivered
+ORD1302,2024-01-12,CloudRetail Pvt Ltd,Bangalore,Fashion,Men T-Shirt,4,2367,9468,6715,2753,Delivered
+ORD1303,2024-01-28,QuickBuy Enterprises,Pune,Electronics,Keyboard,15,4209,63135,48104,15031,Cancelled
+ORD1304,2024-02-07,MegaMart Sellers,Hyderabad,Home Appliances,Mixer Grinder,10,1645,16450,10047,6403,Cancelled
+ORD1305,2024-01-06,UrbanDeals India,Chennai,Fashion,Men T-Shirt,4,4264,17056,13183,3873,Delivered
+ORD1306,2024-03-14,CloudRetail Pvt Ltd,Bangalore,Electronics,Keyboard,5,4581,22905,15153,7752,Cancelled
+ORD1307,2024-02-06,UrbanDeals India,Chennai,Fashion,Men T-Shirt,3,6990,20970,13567,7403,Delivered
+ORD1308,2024-04-25,MegaMart Sellers,Hyderabad,Electronics,Power Bank,15,3836,57540,36940,20600,Delivered
+ORD1309,2024-03-06,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,4,5684,22736,13971,8765,Cancelled
+ORD1310,2024-02-15,CloudRetail Pvt Ltd,Bangalore,Fashion,Jacket,14,2370,33180,21773,11407,Delivered
+ORD1311,2024-03-23,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Iron Box,4,1968,7872,5034,2838,Delivered
+ORD1312,2024-02-01,MegaMart Sellers,Hyderabad,Electronics,Power Bank,10,1052,10520,7969,2551,Delivered
+ORD1313,2024-04-27,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,5,4109,20545,15218,5327,Cancelled
+ORD1314,2024-01-07,MegaMart Sellers,Hyderabad,Home Appliances,Mixer Grinder,3,3990,11970,8950,3020,Delivered
+ORD1315,2024-01-06,QuickBuy Enterprises,Pune,Fashion,Jeans,2,4208,8416,5764,2652,Delivered
+ORD1316,2024-01-21,MegaMart Sellers,Hyderabad,Fashion,Jeans,1,780,780,544,236,Delivered
+ORD1317,2024-04-03,FastBuy Traders,Delhi,Fashion,Women Kurti,15,5334,80010,60659,19351,Delivered
+ORD1318,2024-02-23,FastBuy Traders,Delhi,Electronics,Bluetooth Speaker,13,6851,89063,56619,32444,Delivered
+ORD1319,2024-03-08,SmartKart Solutions,Mumbai,Home Appliances,Mixer Grinder,6,5441,32646,19701,12945,Delivered
+ORD1320,2024-01-20,QuickBuy Enterprises,Pune,Electronics,Wireless Mouse,12,6950,83400,66150,17250,Delivered
+ORD1321,2024-04-08,UrbanDeals India,Chennai,Electronics,Power Bank,9,1400,12600,8483,4117,Delivered
+ORD1322,2024-01-08,QuickBuy Enterprises,Pune,Electronics,Bluetooth Speaker,14,2267,31738,20897,10841,Cancelled
+ORD1323,2024-02-25,SmartKart Solutions,Mumbai,Electronics,Keyboard,10,3206,32060,21517,10543,Cancelled
+ORD1324,2024-04-09,FastBuy Traders,Delhi,Home Appliances,Air Fryer,2,2721,5442,3534,1908,Cancelled
+ORD1325,2024-04-25,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Electric Kettle,8,2931,23448,16955,6493,Cancelled
+ORD1326,2024-03-25,QuickBuy Enterprises,Pune,Fashion,Women Kurti,13,1792,23296,16387,6909,Delivered
+ORD1327,2024-01-21,CloudRetail Pvt Ltd,Bangalore,Electronics,Keyboard,1,1209,1209,827,382,Delivered
+ORD1328,2024-04-28,CloudRetail Pvt Ltd,Bangalore,Fashion,Jeans,9,677,6093,3698,2395,Delivered
+ORD1329,2024-01-08,UrbanDeals India,Chennai,Fashion,Men T-Shirt,14,3155,44170,30621,13549,Delivered
+ORD1330,2024-02-21,CloudRetail Pvt Ltd,Bangalore,Fashion,Jeans,10,1797,17970,11023,6947,Cancelled
+ORD1331,2024-04-21,FastBuy Traders,Delhi,Electronics,Keyboard,10,6570,65700,41788,23912,Delivered
+ORD1332,2024-03-07,FastBuy Traders,Delhi,Electronics,Bluetooth Speaker,5,3523,17615,13730,3885,Delivered
+ORD1333,2024-03-29,UrbanDeals India,Chennai,Fashion,Women Kurti,5,2386,11930,7933,3997,Delivered
+ORD1334,2024-02-26,FastBuy Traders,Delhi,Fashion,Women Kurti,2,6537,13074,8191,4883,Delivered
+ORD1335,2024-02-09,QuickBuy Enterprises,Pune,Electronics,Keyboard,14,2665,37310,26711,10599,Delivered
+ORD1336,2024-02-19,CloudRetail Pvt Ltd,Bangalore,Fashion,Jacket,11,5059,55649,38106,17543,Cancelled
+ORD1337,2024-04-29,FastBuy Traders,Delhi,Electronics,Wireless Mouse,4,2637,10548,8198,2350,Delivered
+ORD1338,2024-03-27,QuickBuy Enterprises,Pune,Home Appliances,Mixer Grinder,6,4244,25464,17989,7475,Delivered
+ORD1339,2024-04-03,UrbanDeals India,Chennai,Home Appliances,Electric Kettle,3,4595,13785,9447,4338,Delivered
+ORD1340,2024-02-15,CloudRetail Pvt Ltd,Bangalore,Electronics,Power Bank,15,1033,15495,10107,5388,Delivered
+ORD1341,2024-04-25,MegaMart Sellers,Hyderabad,Fashion,Jeans,14,4080,57120,39321,17799,Delivered
+ORD1342,2024-01-16,UrbanDeals India,Chennai,Electronics,Wireless Mouse,4,3208,12832,10086,2746,Delivered
+ORD1343,2024-02-14,FastBuy Traders,Delhi,Fashion,Jeans,2,4279,8558,5638,2920,Delivered
+ORD1344,2024-02-21,FastBuy Traders,Delhi,Electronics,Smart Watch,5,5283,26415,16451,9964,Delivered
+ORD1345,2024-04-25,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,11,5923,65153,42581,22572,Delivered
+ORD1346,2024-03-15,SmartKart Solutions,Mumbai,Home Appliances,Mixer Grinder,9,4747,42723,32077,10646,Delivered
+ORD1347,2024-04-25,UrbanDeals India,Chennai,Fashion,Jeans,12,4617,55404,42027,13377,Delivered
+ORD1348,2024-02-22,QuickBuy Enterprises,Pune,Fashion,Jacket,12,6287,75444,51135,24309,Delivered
+ORD1349,2024-02-07,CloudRetail Pvt Ltd,Bangalore,Fashion,Jacket,6,1302,7812,4838,2974,Cancelled
+ORD1350,2024-04-15,QuickBuy Enterprises,Pune,Home Appliances,Electric Kettle,1,5661,5661,4207,1454,Delivered
+ORD1351,2024-02-04,SmartKart Solutions,Mumbai,Electronics,Power Bank,13,2769,35997,26402,9595,Delivered
+ORD1352,2024-02-28,CloudRetail Pvt Ltd,Bangalore,Fashion,Jacket,5,2670,13350,9162,4188,Cancelled
+ORD1353,2024-01-22,SmartKart Solutions,Mumbai,Home Appliances,Air Fryer,2,4819,9638,7548,2090,Cancelled
+ORD1354,2024-04-20,CloudRetail Pvt Ltd,Bangalore,Electronics,Wireless Mouse,11,2247,24717,17361,7356,Delivered
+ORD1355,2024-03-13,FastBuy Traders,Delhi,Electronics,Power Bank,8,3035,24280,18373,5907,Delivered
+ORD1356,2024-04-11,CloudRetail Pvt Ltd,Bangalore,Home Appliances,Iron Box,11,4445,48895,36355,12540,Delivered
+ORD1357,2024-04-04,UrbanDeals India,Chennai,Fashion,Jeans,13,1027,13351,9654,3697,Delivered
+ORD1358,2024-01-31,MegaMart Sellers,Hyderabad,Fashion,Men T-Shirt,12,3459,41508,32847,8661,Delivered
+ORD1359,2024-01-07,FastBuy Traders,Delhi,Home Appliances,Iron Box,5,1163,5815,4632,1183,Delivered
+ORD1360,2024-02-11,FastBuy Traders,Delhi,Home Appliances,Air Fryer,4,3966,15864,11453,4411,Cancelled
+ORD1361,2024-04-14,FastBuy Traders,Delhi,Home Appliances,Electric Kettle,13,4788,62244,45565,16679,Delivered
+ORD1362,2024-01-10,MegaMart Sellers,Hyderabad,Home Appliances,Air Fryer,8,4656,37248,26783,10465,Delivered
+ORD1363,2024-02-02,FastBuy Traders,Delhi,Fashion,Men T-Shirt,1,5358,5358,4156,1202,Delivered
+ORD1364,2024-03-04,FastBuy Traders,Delhi,Home Appliances,Mixer Grinder,13,2845,36985,26951,10034,Delivered
+ORD1365,2024-03-16,FastBuy Traders,Delhi,Home Appliances,Air Fryer,12,3427,41124,28737,12387,Delivered
+ORD1366,2024-02-22,FastBuy Traders,Delhi,Home Appliances,Iron Box,5,1845,9225,5862,3363,Delivered
+ORD1367,2024-01-09,QuickBuy Enterprises,Pune,Fashion,Men T-Shirt,13,3014,39182,25768,13414,Delivered
+ORD1368,2024-02-23,MegaMart Sellers,Hyderabad,Electronics,Keyboard,5,5910,29550,19578,9972,Delivered
+ORD1369,2024-03-04,MegaMart Sellers,Hyderabad,Electronics,Smart Watch,7,2449,17143,13338,3805,Delivered
+ORD1370,2024-02-07,SmartKart Solutions,Mumbai,Home Appliances,Mixer Grinder,1,4203,4203,3182,1021,Delivered
+ORD1371,2024-02-06,SmartKart Solutions,Mumbai,Home Appliances,Mixer Grinder,7,1415,9905,6716,3189,Cancelled
+ORD1372,2024-04-20,MegaMart Sellers,Hyderabad,Home Appliances,Mixer Grinder,5,1978,9890,7749,2141,Delivered
+ORD1373,2024-04-19,FastBuy Traders,Delhi,Fashion,Men T-Shirt,11,2563,28193,22241,5952,Delivered
+ORD1374,2024-01-30,FastBuy Traders,Delhi,Fashion,Men T-Shirt,5,3918,19590,15433,4157,Delivered
+ORD1375,2024-03-05,SmartKart Solutions,Mumbai,Fashion,Jacket,11,4763,52393,32922,19471,Delivered
+ORD1376,2024-02-06,CloudRetail Pvt Ltd,Bangalore,Electronics,Wireless Mouse,8,812,6496,4595,1901,Cancelled
+ORD1377,2024-02-05,CloudRetail Pvt Ltd,Bangalore,Electronics,Smart Watch,14,4447,62258,48909,13349,Delivered
+ORD1378,2024-02-10,UrbanDeals India,Chennai,Home Appliances,Iron Box,10,3769,37690,25477,12213,Cancelled
+ORD1379,2024-03-27,CloudRetail Pvt Ltd,Bangalore,Electronics,Keyboard,3,5647,16941,11095,5846,Delivered
+ORD1380,2024-03-01,QuickBuy Enterprises,Pune,Electronics,Wireless Mouse,1,5421,5421,3534,1887,Cancelled
+ORD1381,2024-02-24,MegaMart Sellers,Hyderabad,Electronics,Smart Watch,2,3082,6164,4886,1278,Cancelled
+ORD1382,2024-04-25,FastBuy Traders,Delhi,Electronics,Keyboard,4,600,2400,1845,555,Cancelled
+ORD1383,2024-01-16,UrbanDeals India,Chennai,Home Appliances,Electric Kettle,6,5520,33120,25550,7570,Delivered
+ORD1384,2024-02-13,SmartKart Solutions,Mumbai,Home Appliances,Iron Box,7,6485,45395,34991,10404,Delivered
+ORD1385,2024-02-17,FastBuy Traders,Delhi,Home Appliances,Air Fryer,3,1096,3288,2379,909,Delivered
+ORD1386,2024-04-12,MegaMart Sellers,Hyderabad,Fashion,Jeans,1,2980,2980,1875,1105,Delivered
+ORD1387,2024-03-06,MegaMart Sellers,Hyderabad,Fashion,Men T-Shirt,4,1748,6992,4748,2244,Delivered
+ORD1388,2024-03-04,MegaMart Sellers,Hyderabad,Fashion,Jeans,5,3310,16550,11085,5465,Delivered
+ORD1389,2024-01-28,MegaMart Sellers,Hyderabad,Fashion,Jacket,13,1280,16640,12704,3936,Cancelled
+ORD1390,2024-02-27,MegaMart Sellers,Hyderabad,Fashion,Jacket,2,5674,11348,6943,4405,Cancelled
+ORD1391,2024-04-26,SmartKart Solutions,Mumbai,Home Appliances,Electric Kettle,11,1668,18348,13184,5164,Delivered
+ORD1392,2024-02-20,MegaMart Sellers,Hyderabad,Fashion,Men T-Shirt,14,2328,32592,23936,8656,Cancelled
+ORD1393,2024-03-14,UrbanDeals India,Chennai,Electronics,Wireless Mouse,13,3654,47502,32649,14853,Cancelled
+ORD1394,2024-04-22,FastBuy Traders,Delhi,Home Appliances,Air Fryer,7,4597,32179,21705,10474,Delivered
+ORD1395,2024-03-04,MegaMart Sellers,Hyderabad,Electronics,Smart Watch,14,3363,47082,32658,14424,Delivered
+ORD1396,2024-01-23,UrbanDeals India,Chennai,Home Appliances,Mixer Grinder,15,6652,99780,70657,29123,Delivered
+ORD1397,2024-01-08,FastBuy Traders,Delhi,Fashion,Men T-Shirt,12,4767,57204,37786,19418,Delivered
+ORD1398,2024-01-07,MegaMart Sellers,Hyderabad,Home Appliances,Electric Kettle,6,5974,35844,27247,8597,Cancelled
+ORD1399,2024-01-09,MegaMart Sellers,Hyderabad,Home Appliances,Electric Kettle,10,3255,32550,25047,7503,Cancelled
+ORD1400,2024-03-22,QuickBuy Enterprises,Pune,Fashion,Men T-Shirt,5,1880,9400,6426,2974,Cancelled
